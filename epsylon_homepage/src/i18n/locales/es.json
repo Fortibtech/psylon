@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "features": "Funcionalidades",
+    "download": "Descargar",
+    "faq": "Preguntas"
+  },
+  "hero": {
+    "title": "Simplifica tus consultas psicológicas",
+    "subtitle": "e-psylon conecta pacientes con psicólogos cualificados, haciendo que la atención de salud mental sea accesible para todos, en cualquier lugar y momento.",
+    "downloadApp": "Descargar la app",
+    "learnMore": "Más información"
+  },
+  "features": {
+    "title": "¿Por qué elegir e-psylon?",
+    "subtitle": "Nuestra aplicación facilita el acceso a la atención psicológica con funciones diseñadas para pacientes y profesionales.",
+    "items": {
+      "booking": {
+        "title": "Reserva fácil de citas",
+        "description": "Reserve consultas en pocos clics según su disponibilidad y preferencias."
+      },
+      "search": {
+        "title": "Búsqueda avanzada",
+        "description": "Encuentre el psicólogo ideal utilizando filtros personalizados (especialidad, disponibilidad, tarifas)."
+      },
+        "consultations": {
+    "title": "Consultas flexibles",
+    "description": "Consultas por videoconferencia."
+  },
+
+      "privacy": {
+        "title": "Confidencialidad garantizada",
+        "description": "Protección de datos personales e intercambios con los más altos estándares de seguridad."
+      },
+      "messaging": {
+        "title": "Mensajería integrada",
+        "description": "Comuníquese fácilmente con su psicólogo entre citas."
+      },
+      "certified": {
+        "title": "Profesionales certificados",
+        "description": "Todos nuestros psicólogos están titulados y sus cualificaciones están verificadas."
+      }
+    }
+  },
+  "download": {
+    "title": "Descarga e-psylon ahora",
+    "subtitle": "Nuestra aplicación está disponible en iOS y Android. Instálala gratis y comienza tu camino hacia el bienestar psicológico.",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "webAccess": "Acceso Web",
+    "alt1": "Pantalla 1 de la app e-psylon",
+    "alt2": "Pantalla 2 de la app e-psylon",
+    "alt3": "Pantalla 3 de la app e-psylon",
+    "alt4": "Pantalla 4 de la app e-psylon"
+  },
+  "testimonials": {
+    "title": "Lo que dicen de nosotros",
+    "subtitle": "Descubre los testimonios de nuestros usuarios, pacientes y profesionales de la salud mental."
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "¿Tienes preguntas sobre e-psylon? Consulta nuestras FAQ o contáctanos directamente.",
+    "items": [
+      {
+        "question": "¿Cómo funciona e-psylon?",
+        "answer": "e-psylon es una aplicación que conecta a pacientes con psicólogos calificados. Puedes buscar un profesional según distintos criterios (especialidad, disponibilidad, tarifas), reservar una cita en línea y asistir a consultas en consulta, a domicilio o por videoconferencia."
+      },
+      {
+        "question": "¿Se reembolsan las consultas?",
+        "answer": "Dependiendo de tu seguro, las consultas pueden ser parcialmente o totalmente reembolsadas. La aplicación te permite generar recibos de pago automáticamente para presentar a tu póliza de seguro."
+      },
+      {
+        "question": "¿Cómo se seleccionan los psicólogos?",
+        "answer": "Todos los psicólogos en e-psylon son profesionales certificados cuyas credenciales verificamos. Deben proporcionar sus diplomas, números ADELI y documentos de seguro profesional antes de poder ejercer en nuestra plataforma."
+      },
+      {
+        "question": "¿Puedo cancelar o reprogramar una cita?",
+        "answer": "Sí, puedes cancelar o reprogramar una cita directamente desde la aplicación. Ten en cuenta que pueden aplicarse cargos por cancelación tardía según la política de cada psicólogo."
+      },
+      {
+        "question": "¿Cómo se lleva a cabo una consulta por videoconferencia?",
+        "answer": "Las consultas por videoconferencia se realizan directamente a través de nuestra aplicación segura. A la hora programada, recibirás una notificación para unirte a la sesión. Todos los intercambios están encriptados para garantizar la confidencialidad."
+      },
+      {
+        "question": "¿La aplicación es gratuita?",
+        "answer": "Sí, descargar y usar la aplicación e-psylon es completamente gratuito. Solo pagas los honorarios del psicólogo durante tus consultas, sin cargos adicionales."
+      }
+    ],
+    "notFound": "¿No has encontrado respuesta a tu pregunta?",
+    "contactUs": "Contáctanos"
+  },
+  "footer": {
+    "quickLinks": "Enlaces rápidos",
+    "legal": "Legal",
+    "contact": "Contacto",
+    "rights": "Todos los derechos reservados."
+  }
+}

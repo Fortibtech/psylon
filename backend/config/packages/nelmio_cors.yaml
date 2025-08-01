@@ -1,0 +1,18 @@
+nelmio_cors:
+    defaults:
+        # Si vous voulez autoriser tous les domaines (SAUF en production critique),
+        # origin_regex: true + '*' signifie « autoriser n'importe quelle origine ».
+        origin_regex: true
+        allow_origin: ['*']
+        allow_methods: ['GET', 'OPTIONS', 'POST', 'PUT', 'PATCH', 'DELETE']
+        allow_headers: ['Content-Type', 'Authorization']
+        expose_headers: ['Link']   # facultatif, selon vos besoins
+        max_age: 3600             # cache de réponse CORS en secondes
+        # allow_credentials: false # si vous n'utilisez pas de cookies/session cross‐origin, laissez false
+    paths:
+        '^/':                       # s’applique à toutes les routes (commençant par "/")
+            # en laissant « null », on hérite des réglages de defaults pour ce path
+            # (origin_regex: true, allow_origin: ['*'], etc.)
+            # Si vous souhaitez des réglages très spécifiques pour ce path, 
+            # remplacez null par un bloc YAML reprenant la configuration.
+            null

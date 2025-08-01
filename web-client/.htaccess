@@ -1,0 +1,20 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # 1) Si l'URL commence par /api, on la redirige vers le dossier public de Symfony
+    #    IMPORTANT : adaptez ../back/public au chemin réel de votre API Symfony.
+    RewriteCond %{REQUEST_URI} ^/api
+    RewriteRule ^api/(.*)$ ../back/public/api/$1 [L,QSA]
+
+    # 2) Si la requête cible un fichier ou un dossier existant (ex. CSS, JS, images),
+    #    on le sert directement sans réécriture.
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # 3) Sinon, on renvoie index.html (SPA React) pour que le router client prenne le relais
+    RewriteRule ^ index.html [L]
+</IfModule>
+
+# Si besoin, vous pouvez forcer index.html comme page d'accueil
+DirectoryIndex index.html

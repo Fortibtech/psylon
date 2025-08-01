@@ -1,0 +1,98 @@
+{
+  "nav": {
+    "features": "Fonctionnalités",
+    "download": "Télécharger",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "Simplifiez vos consultations psychologiques",
+    "subtitle": "e-psylon connecte les patients avec des psychologues qualifiés, rendant les soins de santé mentale accessibles à tous, partout, à tout moment.",
+    "downloadApp": "Télécharger l'app",
+    "learnMore": "En savoir plus"
+  },
+  "features": {
+    "title": "Pourquoi choisir e-psylon ?",
+    "subtitle": "Notre application facilite l'accès aux soins psychologiques avec des fonctionnalités conçues pour les patients et les professionnels.",
+    "items": {
+      "booking": {
+        "title": "Prise de rendez-vous facile",
+        "description": "Réservez des consultations en quelques clics selon vos disponibilités et préférences."
+      },
+      "search": {
+        "title": "Recherche avancée",
+        "description": "Trouvez le psychologue idéal grâce à des filtres personnalisés (spécialité, disponibilité, tarifs)."
+      },
+      "consultations": {
+        "title": "Consultations flexibles",
+        "description": "Consultations en visioconférence."
+      },
+      "privacy": {
+        "title": "Confidentialité garantie",
+        "description": "Protection des données personnelles et des échanges avec les plus hauts standards de sécurité."
+      },
+      "messaging": {
+        "title": "Messagerie intégrée",
+        "description": "Communiquez facilement avec votre psychologue entre les rendez-vous."
+      },
+      "certified": {
+        "title": "Professionnels certifiés",
+        "description": "Tous nos psychologues sont diplômés et leurs qualifications sont vérifiées."
+      }
+    }
+  },
+  
+  "testimonials": {
+    "title": "Ce qu'ils disent de nous",
+    "subtitle": "Découvrez les témoignages de nos utilisateurs, patients et professionnels de la santé mentale."
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "subtitle": "Vous avez des questions sur e-psylon ? Consultez notre FAQ ou contactez-nous directement.",
+    "items": [
+      {
+        "question": "Comment fonctionne e-psylon ?",
+        "answer": "e-psylon est une application qui met en relation les patients avec des psychologues qualifiés. Vous pouvez rechercher un professionnel selon différents critères (spécialité, disponibilité, tarifs), prendre rendez-vous en ligne et consulter en cabinet, à domicile ou en visioconférence."
+      },
+      {
+        "question": "Les consultations sont-elles remboursées ?",
+        "answer": "Selon votre mutuelle et votre contrat, les consultations peuvent être partiellement ou totalement remboursées. L'application vous permet de générer automatiquement des attestations de paiement à transmettre à votre assurance."
+      },
+      {
+        "question": "Comment sont sélectionnés les psychologues ?",
+        "answer": "Tous les psychologues présents sur e-psylon sont des professionnels diplômés dont nous vérifions les qualifications. Ils doivent fournir leurs diplômes, numéros ADELI et justificatifs d'assurance professionnelle avant de pouvoir exercer sur notre plateforme."
+      },
+      {
+        "question": "Puis-je annuler ou reporter un rendez-vous ?",
+        "answer": "Oui, vous pouvez annuler ou reporter un rendez-vous directement depuis l'application. Veuillez noter que des frais peuvent s'appliquer en cas d'annulation tardive, selon la politique du psychologue consultée."
+      },
+      {
+        "question": "Comment se déroule une consultation en visioconférence ?",
+        "answer": "Les consultations en visioconférence se déroulent directement via notre application sécurisée. Au moment du rendez-vous, vous recevez une notification pour vous connecter à la séance. La confidentialité des échanges est garantie par notre système de chiffrement."
+      },
+      {
+        "question": "L'application est-elle gratuite ?",
+        "answer": "Oui, le téléchargement et l'utilisation de l'application e-psylon sont entièrement gratuits. Vous ne payez que les honoraires du psychologue lors de vos consultations, sans frais supplémentaires."
+      }
+    ],
+    "notFound": "Vous n'avez pas trouvé de réponse à votre question ?",
+    "contactUs": "Contactez-nous"
+  },
+  "footer": {
+    "quickLinks": "Liens rapides",
+    "legal": "Légal",
+    "contact": "Contact",
+    "rights": "Tous droits réservés."
+  },
+  "download": {
+    "title": "Téléchargez e-psylon dès maintenant",
+    "subtitle": "Notre application est disponible sur iOS et Android. Installez-la gratuitement et commencez votre parcours vers un mieux-être psychologique.",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "webAccess": "Accès Web",
+    "alt1": "Capture d’écran 1 de l’app e-psylon",
+    "alt2": "Capture d’écran 2 de l’app e-psylon",
+    "alt3": "Capture d’écran 3 de l’app e-psylon",
+    "alt4": "Capture d’écran 4 de l’app e-psylon"
+  }
+  
+}

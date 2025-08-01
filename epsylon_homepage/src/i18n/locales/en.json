@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "features": "Features",
+    "download": "Download",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "Simplify your psychological consultations",
+    "subtitle": "e-psylon connects patients with qualified psychologists, making mental health care accessible to everyone, anywhere, anytime.",
+    "downloadApp": "Download the app",
+    "learnMore": "Learn more"
+  },
+  "features": {
+    "title": "Why choose e-psylon?",
+    "subtitle": "Our application facilitates access to psychological care with features designed for both patients and professionals.",
+    "items": {
+      "booking": {
+        "title": "Easy appointment booking",
+        "description": "Book consultations in a few clicks according to your availability and preferences."
+      },
+      "search": {
+        "title": "Advanced search",
+        "description": "Find the ideal psychologist using personalized filters (specialty, availability, rates)."
+      },
+      "consultations": {
+    "title": "Flexible consultations",
+    "description": "Video consultations."
+  },
+      "privacy": {
+        "title": "Guaranteed confidentiality",
+        "description": "Protection of personal data and exchanges with the highest security standards."
+      },
+      "messaging": {
+        "title": "Integrated messaging",
+        "description": "Communicate easily with your psychologist between appointments."
+      },
+      "certified": {
+        "title": "Certified professionals",
+        "description": "All our psychologists are qualified and their credentials are verified."
+      }
+    }
+  },
+  "download": {
+    "title": "Download e-psylon now",
+    "subtitle": "Our application is available on iOS and Android. Install it for free and start your journey to psychological well-being.",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "webAccess": "Web Access",
+    "alt1": "e-psylon app screen 1",
+    "alt2": "e-psylon app screen 2",
+    "alt3": "e-psylon app screen 3",
+    "alt4": "e-psylon app screen 4"
+  },
+  "testimonials": {
+    "title": "What they say about us",
+    "subtitle": "Discover testimonials from our users, patients, and mental health professionals."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Do you have questions about e-psylon? Check our FAQ or contact us directly.",
+    "items": [
+      {
+        "question": "How does e-psylon work?",
+        "answer": "e-psylon is an app that connects patients with qualified psychologists. You can search for a professional by various criteria (specialty, availability, rates), book an appointment online, and attend in-office, at-home, or video consultations."
+      },
+      {
+        "question": "Are consultations reimbursed?",
+        "answer": "Depending on your insurance plan, consultations may be partially or fully reimbursed. The app allows you to generate payment receipts automatically to submit to your insurance."
+      },
+      {
+        "question": "How are psychologists selected?",
+        "answer": "All psychologists on e-psylon are certified professionals whose credentials we verify. They must provide their diplomas, ADELI numbers, and professional insurance documents before they can practice on our platform."
+      },
+      {
+        "question": "Can I cancel or reschedule an appointment?",
+        "answer": "Yes, you can cancel or reschedule an appointment directly from the app. Please note that late cancellation fees may apply according to each psychologist’s policy."
+      },
+      {
+        "question": "What happens during a video consultation?",
+        "answer": "Video consultations take place directly within our secure application. At the scheduled time, you will receive a notification to join the session. All exchanges are encrypted to guarantee confidentiality."
+      },
+      {
+        "question": "Is the app free?",
+        "answer": "Yes, downloading and using the e-psylon app is completely free. You only pay the psychologist’s fees during your consultations, with no additional charges."
+      }
+    ],
+    "notFound": "Haven't found an answer to your question?",
+    "contactUs": "Contact us"
+  },
+  "footer": {
+    "quickLinks": "Quick links",
+    "legal": "Legal",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  }
+}

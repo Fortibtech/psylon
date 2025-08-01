@@ -1,0 +1,50 @@
+# config/packages/security.yaml
+security:
+  password_hashers:
+    App\Entity\User:
+      algorithm: auto
+
+  providers:
+    app_user_provider:
+      entity:
+        class: App\Entity\User
+        property: email
+
+  firewalls:
+    # Désactive complètement la sécurité pour l'endpoint d'inscription
+    register:
+      pattern: ^/api/register
+      security: false
+
+    # Autorise l'accès anonyme pour le login et gère le JSON-login
+    login:
+      pattern: ^/api/login_check
+      stateless: true
+      json_login:
+        check_path:               /api/login_check
+        username_path:            email
+        password_path:            password
+        success_handler:          lexik_jwt_authentication.handler.authentication_success
+        failure_handler:          lexik_jwt_authentication.handler.authentication_failure
+
+    # Toute autre route /api passe par le JWT authenticator
+    api:
+      pattern:   ^/api
+      stateless: true
+      jwt: ~
+
+    # On laisse le profiler, assets, etc. hors sécurité
+    dev:
+      pattern:   ^/(_(profiler|wdt)|css|images|js)/
+      security:  false
+
+  access_control:
+    - { path: "^/practitioners/?$",       methods: [GET], roles: IS_AUTHENTICATED_ANONYMOUSLY }
+    - { path: "^/practitioners/\\d+/?$",    methods: [GET], roles: IS_AUTHENTICATED_ANONYMOUSLY }
+    - { path: "^/availability_slots",     methods: [GET], roles: IS_AUTHENTICATED_ANONYMOUSLY }
+    - { path: "^/practitioners/\\d+/availability_slots/?$", methods: [GET], roles: IS_AUTHENTICATED_ANONYMOUSLY }
+
+    - { path: "^/api/register",  roles: IS_AUTHENTICATED_ANONYMOUSLY }
+    - { path: "^/api/login_check", roles: IS_AUTHENTICATED_ANONYMOUSLY }
+
+    - { path: "^/api",           roles: IS_AUTHENTICATED_FULLY }

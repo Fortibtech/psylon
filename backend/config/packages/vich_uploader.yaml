@@ -1,0 +1,9 @@
+vich_uploader:
+    db_driver: orm
+    mappings:
+        practitioner_photos:
+            uri_prefix: /uploads/practitioners
+            upload_destination: '%kernel.project_dir%/public/uploads/practitioners'
+            # Optionnel : pattern de nommage, ex. « md5(originalName) »
+            # namer: Vich\UploaderBundle\Naming\SmartUniqueNamer
+            # anonymize: true

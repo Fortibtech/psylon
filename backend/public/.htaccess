@@ -1,0 +1,19 @@
+<IfModule mod_rewrite.c>
+    # Active le module Rewrite
+    RewriteEngine On
+
+    # 1) Conserver l'en-tête Authorization pour PHP (utile si vous utilisez JWT)
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # 2) Si la requête cible un fichier ou un dossier existant, on le sert directement
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # 3) Sinon, on redirige tout vers index.php (le front controller Symfony)
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+# Optionnel : si votre hébergeur supporte mod_negotiation et que vous avez plusieurs index, vous pouvez forcer index.php comme priorité :
+DirectoryIndex index.php

@@ -1,0 +1,31 @@
+import React from 'react';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import Features from './components/Features';
+import Download from './components/Download';
+import Testimonials from './components/Testimonials';
+import FAQ from './components/FAQ';
+import Footer from './components/Footer';
+import { ThemeProvider } from './context/ThemeContext';
+import { LanguageProvider } from './context/LanguageContext';
+
+function App() {
+  return (
+    <LanguageProvider>
+      <ThemeProvider>
+        <div className="min-h-screen bg-gradient-to-b from-white to-teal-50">
+          <Navbar />
+          <main>
+            <Hero />
+            <Features />
+            <Download />
+            <FAQ />
+          </main>
+          <Footer />
+        </div>
+      </ThemeProvider>
+    </LanguageProvider>
+  );
+}
+
+export default App;
